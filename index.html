@@ -1,3 +1,85 @@
+
+dime directamente como editar index
+
+Abre directamente
+Editar index.html en GitHub.
+
+    Pulsa Ctrl+F, busca id="wp3-report" y cierra el buscador con Esc. Justo encima de la línea que empieza por <div id="wp3-report" hay un </div>. Deja ese </div> donde está.
+    Selecciona desde el principio de la línea <div id="wp3-report" hasta justo antes de <!-- End Reports Section -->. Deja el comentario final intacto y pega este bloque. Incluye la tarjeta de Bruselas y la nueva tarjeta de Cluj con el enlace al PDF que ya has subido.
+
+      </div>
+
+      <div id="wp3-report" class="col-lg-6 d-flex align-items-stretch mb-4">
+        <div style="background:#fff; border-radius:12px; box-shadow:0 2px 15px rgba(0,0,0,0.08); padding:24px; width:100%;">
+          <h4 style="font-weight:700; color:#37517e;">Collaborative Housing and applied research</h4>
+          <p>Bruxelles, Belgium<br>24–25.02.2026</p>
+          <div>
+            <a href="/assets/img/NETCO%20WP%203_HOST_%20EVENT%20DESCRIPTION%20SHEET.docx.pdf"
+               class="btn-learn-more" target="_blank" rel="noopener">Open PDF</a>
+            <a href="/assets/img/NETCO%20WP%203_HOST_%20EVENT%20DESCRIPTION%20SHEET.docx.pdf"
+               class="btn-learn-more" target="_blank" rel="noopener" download
+               style="margin-left:12px;">Download PDF</a>
+            <a href="#wp3-report" class="btn-learn-more"
+               style="margin-left:12px;">Link to this report</a>
+          </div>
+        </div>
+      </div>
+
+      <div id="wp4-report" class="col-lg-6 d-flex align-items-stretch mb-4">
+        <div style="background:#fff; border-radius:12px; box-shadow:0 2px 15px rgba(0,0,0,0.08); padding:24px; width:100%;">
+          <h4 style="font-weight:700; color:#37517e;">NETCO European Conference: Rural Cohousing and Social Inclusion</h4>
+          <p>Cluj-Napoca, Romania<br>14–16.10.2026</p>
+          <div>
+            <a href="/assets/img/wp%204.pdf"
+               class="btn-learn-more" target="_blank" rel="noopener">Open PDF</a>
+            <a href="/assets/img/wp%204.pdf"
+               class="btn-learn-more" target="_blank" rel="noopener" download
+               style="margin-left:12px;">Download PDF</a>
+            <a href="#wp4-report" class="btn-learn-more"
+               style="margin-left:12px;">Link to this report</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    Pulsa Commit changes… arriba a la derecha. Escribe Add Cluj-Napoca WP4 report, selecciona Commit directly to the master branch si aparece y confirma con Commit changes.
+
+Cuando se publique, abre la tarjeta de Cluj-Napoca y prueba Open PDF.
+
+Selecciona desde el principio de la línea <div id="wp3-report" hasta justo antes de <!-- End Reports Section --> no entiend si tenfo que borrar y añadr o solo borrar
+
+Tienes que reemplazar ese trozo por el bloque que te pasé. Selecciónalo y, con el texto todavía resaltado, pulsa Ctrl+V. Al pegar, GitHub borra automáticamente lo seleccionado y pone el bloque nuevo en su sitio.
+
+El bloque nuevo ya trae la tarjeta de WP3 (Bruselas) y añade la de WP4 (Cluj). Al terminar debes ver las dos tarjetas en el código, seguidas del comentario <!-- End Reports Section -->.
+y como quedara maquetado? mira otras coversaciones para wue quede todo iguañ
+
+La tarjeta de Cluj quedará a la derecha de Bruselas en ordenador y justo debajo en móvil. He revisado las conversaciones anteriores y el HTML que adjuntaste. El bloque que te pasé conserva el diseño de Reports: fondo blanco, bordes redondeados, sombra suave, título azul y los mismos tres botones.
+Fila en ordenador	Izquierda	Derecha
+1	WP1 · Webinar	WP2 · Montpellier
+2	WP3 · Bruselas	WP4 · Cluj-Napoca
+
+En el HTML actual, Bruselas está metida dentro del bloque de Montpellier por dónde cae un </div>. El bloque nuevo corrige ese cierre para que cada tarjeta ocupe su propia columna.
+
+Antes de guardar, comprueba el archivo. En una conversación anterior trabajábamos en
+netco2/index.html, y antes te enlacé al index.html de la raíz. No he podido verificar cuál sirve ahora la web. El archivo que coincide con el código que me pasaste contiene id="wp3-report" y, justo debajo, el título Collaborative Housing and applied research. Ahí es donde puedes pegar el bloque.
+no me puedes dar todo el index para copiar pegar y asi no me lio
+
+Aquí tienes el
+index.html.txt completo, listo para copiar. Lo he preparado a partir del HTML que adjuntaste, con la tarjeta de Cluj junto a Bruselas y los botones enlazados a wp 4.pdf.
+
+    Abre el archivo de arriba como texto. Pulsa Ctrl+A y Ctrl+C para copiarlo entero.
+    En GitHub, abre el index.html que contiene la sección Reports y pulsa el lápiz Edit this file. Haz clic dentro del código, pulsa Ctrl+A y luego Ctrl+V. Esta vez sí reemplazas todo el contenido del editor.
+    Pulsa Commit changes… y confirma con el mensaje Add Cluj-Napoca WP4 report.
+
+El archivo está basado en la copia que me pasaste. Antes de confirmar, revisa que GitHub muestre cambios solo en la sección Reports. Cuando se publique, prueba el botón Open PDF en la tarjeta de Cluj.
+index.html.txtDocument
+Outputs
+index.html.txtDoc
+Sources
+Pasted text(4).txt
 <!DOCTYPE html>
 <html lang="en">
 
@@ -736,6 +818,7 @@
             </a>
           </div>
         </div>
+      </div>
 <div id="wp3-report" class="col-lg-6 d-flex align-items-stretch mb-4">
   <div style="background:#fff; border-radius:12px; box-shadow:0 2px 15px rgba(0,0,0,0.08); padding:24px; width:100%;">
 
@@ -771,6 +854,36 @@
 
   </div>
 </div>
+
+      <div id="wp4-report" class="col-lg-6 d-flex align-items-stretch mb-4">
+        <div style="background:#fff; border-radius:12px; box-shadow:0 2px 15px rgba(0,0,0,0.08); padding:24px; width:100%;">
+          <h4 style="font-weight:700; color:#37517e;">NETCO European Conference: Rural Cohousing and Social Inclusion</h4>
+          <p>Cluj-Napoca, Romania<br>14–16.10.2026</p>
+
+          <div>
+            <a href="/assets/img/wp%204.pdf"
+               class="btn-learn-more"
+               target="_blank"
+               rel="noopener">
+              Open PDF
+            </a>
+
+            <a href="/assets/img/wp%204.pdf"
+               class="btn-learn-more"
+               target="_blank"
+               rel="noopener"
+               download
+               style="margin-left:12px;">
+              Download PDF
+            </a>
+
+            <a href="#wp4-report"
+               class="btn-learn-more"
+               style="margin-left:12px;">
+              Link to this report
+            </a>
+          </div>
+        </div>
       </div>
 
     </div>
@@ -984,3 +1097,5 @@
 
 </body>
 </html>
+
+
